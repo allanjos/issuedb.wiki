@@ -9,4 +9,4 @@ Next functionalities
 * Possibility to use the application on console mode.
 * Synchronize with cloud.
 
-See more on <a href="https://sourceforge.net/p/issuedb/tickets/">Tickets</a> section.
+See more on <a href="https://github.com/allanjos/issuedb/issues?q=is%3Aissue+is%3Aclosed">Tickets</a> section.
