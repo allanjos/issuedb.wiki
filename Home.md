@@ -2,7 +2,7 @@
 
 **Sections:**
 
-* [Basics](Basics.md "Basic information about issuedb.")
-* [Future](Future.md "Future")
-* [Compiling the source](Compiling.md "Information about compiling the application source.")
-* [Changelog](https://sourceforge.net/p/issuedb/wiki/Changelog/ "Changelog")
+* [Basics](Basics "Basic information about issuedb.")
+* [Future](Future "Future")
+* [Compiling the source](Compiling "Information about compiling the application source.")
+* [Changelog](Changelog "Changelog")
