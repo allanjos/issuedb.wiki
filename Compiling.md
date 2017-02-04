@@ -1,12 +1,12 @@
-Linux / Mac OS X
-================
+Platforms
+=========
 
 Tested on:
 - <a href="https://getfedora.org">Fedora Linux</a> 19-25
-- <a href="https://getfedora.org">Debian</a> 7-8
-- <a href="http://www.apple.com">Mac OS X</a> 10.6.8 - 10.10.1
-- <a href="http://www.freebsd.org">FreeBSD</a> 10.1
-- <a href="http://www.microsoft.com">Microsoft Windows</a> Vista, 7, 8.1, 10.
+- <a href="https://www.debian.org">Debian</a> 7-8
+- <a href="https://www.apple.com">Mac OS X</a> 10.6.8 - 10.10.1
+- <a href="https://www.freebsd.org">FreeBSD</a> 10.1
+- <a href="https://www.microsoft.com">Microsoft Windows</a> Vista, 7, 8.1, 10.
 
 Build steps
 -----------
