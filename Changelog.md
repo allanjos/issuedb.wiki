@@ -1,3 +1,7 @@
+**0.2.4**
+
+- Center dialogs on parent window.
+
 **0.2.3**
 
 - Reload projects list after register a new project.
