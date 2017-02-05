@@ -54,14 +54,13 @@ Execute the main application:
 <br/>
 After this will be generated a file named issues.db that is a <a href="http://www.sqlite.org/">SQLite</a> database file.
 
-Mac OS X
---------
+## Mac OS X
 
 On Mac OS X is used MacPorts environment to build issuedb. You need to install the development tools to build and <a href="http://xquartz.macosforge.org/landing/">XQuartz</a> to execute application.
 <br/>
 
-Microsoft Windows using MinGW / Msys
-====================================
+## Microsoft Windows using MinGW / Msys
+
 
 On <a href="http://www.microsoft.com/">Microsoft Windows</a>, issuedb is built using <a href="http://www.mingw.org/">MinGW / Msys</a>
 
