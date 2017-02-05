@@ -1,5 +1,4 @@
-Platforms
-=========
+## Platforms
 
 Tested on:
 - <a href="https://getfedora.org">Fedora Linux</a> 19-25
@@ -8,8 +7,7 @@ Tested on:
 - <a href="https://www.freebsd.org">FreeBSD</a> 10.1
 - <a href="https://www.microsoft.com">Microsoft Windows</a> Vista, 7, 8.1, 10.
 
-Build steps
------------
+## Build steps
 
 On the first time that you build, you need to regenerate some build files with the command:
 
@@ -31,6 +29,14 @@ Enter on issuedb source directory.
     ../configure --prefix=<INSTALL-DIR>
 
     make
+
+### Execution
+
+    ./issuedb
+
+### Installation
+
+To install on the prefix specified in configure call:
 
     make install
 
