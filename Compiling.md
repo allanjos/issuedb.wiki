@@ -6,7 +6,7 @@ Tested on:
 - <a href="https://www.freebsd.org">FreeBSD</a> 10.1
 - <a href="https://www.openbsd.org">OpenBSD</a> 5.6
 - <a href="https://www.apple.com">Mac OS X</a> 10.6.8 - 10.10.1
-- <a href="https://www.microsoft.com">Microsoft Windows</a> Vista, 7, 8.1, 10.
+- <a href="https://www.microsoft.com">Microsoft Windows</a> Vista, 7, 8.0, 8.1, 10.
 
 ## Build steps
 
