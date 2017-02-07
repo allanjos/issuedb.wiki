@@ -6,3 +6,6 @@
 * [Future](Future "Future")
 * [Compiling the source](Compiling "Information about compiling the application source.")
 * [Changelog](Changelog "Changelog")
+
+<br/>
+[IssueDB Homepage](https://allanjos.github.io/issuedb/ "Go to project homepage")
