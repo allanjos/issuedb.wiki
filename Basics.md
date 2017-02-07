@@ -20,7 +20,7 @@ You can save a copy of the database if you want a backup version or to
 open it in another instance of the issuedb application executed in the same 
 or another computer.
 
-## Mac OS X
+# Mac OS X
 
 On **Mac OS X**, **issuedb** is executed under X11 (<a href="http://xquartz.macosforge.org/landing/">XQuartz</a>).
 <br/>
